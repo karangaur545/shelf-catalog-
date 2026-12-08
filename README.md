@@ -19,6 +19,10 @@ npm run typecheck    # tsc --noEmit
 
 To see loading states, create `.env` with `VITE_API_DELAY=1500` (DummyJSON's `?delay=` param is added to every request).
 
+## Deploy (Vercel)
+
+`vercel.json` builds the app, serves `dist/client/assets` as static files and sends every other request to `api/index.js`, which re-exports the same Express SSR app from `server.js`. The build moves `index.html` out of `dist/client` so `/` is always server-rendered. Locally nothing changes: `npm start` still runs `app.listen`.
+
 ## Structure
 
 ```

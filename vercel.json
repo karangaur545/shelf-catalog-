@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && mv dist/client/index.html dist/index.html",
+  "outputDirectory": "dist/client",
+  "functions": {
+    "api/index.js": { "includeFiles": "dist/**" }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
+}
