@@ -1,0 +1,135 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-rest);
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+/* Keyboard focus on the inner link outlines the whole card. */
+.card:has(.link:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: var(--color-bg);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.badge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+}
+.badgeDanger {
+  background: var(--color-danger);
+}
+
+.heart {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  z-index: 2; /* above the stretched link */
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  /* 2 lines max */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 48px;
+}
+
+.link {
+  text-decoration: none;
+  color: var(--color-text);
+}
+.link:focus-visible {
+  outline: none; /* the card shows the outline */
+}
+.link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.price {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.original {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-muted);
+}
+
+.out .price {
+  color: var(--color-muted);
+}
+.out .image {
+  opacity: 0.6;
+}
+
+/* Under 480px: compact card */
+@media (max-width: 479px) {
+  .body {
+    padding: var(--space-3);
+    gap: var(--space-1);
+  }
+  .title {
+    font-size: 14px;
+    line-height: 20px;
+    min-height: 40px;
+  }
+  .price {
+    font-size: 16px;
+  }
+  .badge {
+    top: var(--space-2);
+    left: var(--space-2);
+  }
+}

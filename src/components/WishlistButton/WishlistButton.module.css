@@ -1,0 +1,27 @@
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-rest);
+  color: var(--color-muted);
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 0.15s, color 0.15s;
+}
+.icon:hover {
+  color: var(--color-danger);
+  transform: scale(1.08);
+}
+.saved {
+  color: var(--color-danger);
+}
+
+.full {
+  height: 44px;
+  min-width: 200px;
+}
