@@ -1,0 +1,20 @@
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+
+.footer {
+  margin-top: var(--space-6);
+}
+
+.end {
+  text-align: center;
+}
+
+.sentinel {
+  height: 1px;
+}
