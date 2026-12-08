@@ -1,4 +1,5 @@
 # Shelf: product catalog (React + Vite SSR)
+vercel link -  https://shelf-catalog-six.vercel.app/
 
 A small product catalog on the [DummyJSON](https://dummyjson.com/docs/products) API. Plain React 18 + TypeScript + React Router, server-rendered with a small Express server (the official Vite SSR setup). No framework, no component library.
 
